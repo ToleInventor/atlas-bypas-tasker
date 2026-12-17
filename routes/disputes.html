@@ -1,0 +1,91 @@
+<main data-app-main="true" class="bg-muted/30 flex min-h-svh min-w-0 flex-1 flex-col">
+  <div class="flex flex-1 flex-col gap-6 p-6">
+    <div class="mx-auto max-w-3xl space-y-6">
+      <div class="flex items-center justify-between">
+        <div>
+          <h1 class="flex items-center gap-2 text-2xl font-semibold tracking-tight">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gavel h-6 w-6">
+              <path d="m14.5 12.5-8 8a2.119 2.119 0 1 1-3-3l8-8"></path>
+              <path d="m16 16 6-6"></path>
+              <path d="m8 8 6-6"></path>
+              <path d="m9 7 8 8"></path>
+              <path d="m21 11-8-8"></path>
+            </svg>
+            Feedback
+          </h1>
+          <p class="text-muted-foreground text-sm">Review T3 changes to your work and quality audit outcomes</p>
+        </div>
+        <button data-slot="button" class="inline-flex items-center justify-center whitespace-nowrap text-sm font-medium transition-all duration-200 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive active:scale-[0.98] border bg-background shadow-[var(--shadow-sm)] hover:bg-accent hover:text-accent-foreground hover:shadow-[var(--shadow-card)] dark:bg-input/30 dark:border-input dark:hover:bg-input/50 h-8 rounded-lg gap-1.5 px-3 has-[&gt;svg]:px-2.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-refresh-cw mr-2 h-4 w-4">
+            <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+            <path d="M21 3v5h-5"></path>
+            <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+            <path d="M8 16H3v5"></path>
+          </svg>
+          Refresh
+        </button>
+      </div>
+
+      <div dir="ltr" data-orientation="horizontal" data-tabs-root="true">
+        <div role="tablist" aria-orientation="horizontal" class="h-10 items-center justify-center rounded-lg bg-muted p-1 text-muted-foreground grid w-full grid-cols-4" tabindex="0" data-orientation="horizontal" style="outline: none;">
+          <button type="button" role="tab" aria-selected="true" aria-controls="radix-_r_1h_-content-feedback" data-state="active" id="radix-_r_1h_-trigger-feedback" data-tab="feedback" class="inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-sm relative" tabindex="-1" data-orientation="horizontal" data-radix-collection-item="">Feedback</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="radix-_r_1h_-content-disputes" data-state="inactive" id="radix-_r_1h_-trigger-disputes" data-tab="disputes" class="inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-sm" tabindex="-1" data-orientation="horizontal" data-radix-collection-item="">Past Disputes</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="radix-_r_1h_-content-reviews" data-state="inactive" id="radix-_r_1h_-trigger-reviews" data-tab="reviews" class="inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-sm relative" tabindex="-1" data-orientation="horizontal" data-radix-collection-item="">My Reviews</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="radix-_r_1h_-content-audits" data-state="inactive" id="radix-_r_1h_-trigger-audits" data-tab="audits" class="inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-sm relative" tabindex="-1" data-orientation="horizontal" data-radix-collection-item="">Quality Audits</button>
+        </div>
+
+        <div data-state="active" data-orientation="horizontal" role="tabpanel" aria-labelledby="radix-_r_1h_-trigger-feedback" id="radix-_r_1h_-content-feedback" data-panel="feedback" tabindex="0" class="ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 space-y-4 mt-4" style="">
+          <div class="rounded-xl border bg-card text-card-foreground transition-all duration-200 shadow-[var(--shadow-card)]">
+            <div class="p-6 py-12 text-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check-big text-muted-foreground/50 mx-auto mb-4 h-12 w-12">
+                <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+                <path d="m9 11 3 3L22 4"></path>
+              </svg>
+              <p class="font-medium">No pending feedback</p>
+              <p class="text-muted-foreground mt-1 text-sm">When a T3 reviewer changes your work, it will appear here for you to review.</p>
+            </div>
+          </div>
+        </div>
+
+        <div data-state="inactive" data-orientation="horizontal" role="tabpanel" aria-labelledby="radix-_r_1h_-trigger-disputes" id="radix-_r_1h_-content-disputes" data-panel="disputes" tabindex="0" class="ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 space-y-4 mt-4" hidden="">
+          <div class="rounded-xl border bg-card text-card-foreground transition-all duration-200 shadow-[var(--shadow-card)]">
+            <div class="p-6 py-12 text-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-inbox text-muted-foreground/50 mx-auto mb-4 h-12 w-12">
+                <polyline points="22 12 16 12 14 15 10 15 8 12 2 12"></polyline>
+                <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path>
+              </svg>
+              <p class="font-medium">No disputes yet</p>
+              <p class="text-muted-foreground mt-1 text-sm">You haven't filed any disputes. If you do, they'll show up here.</p>
+            </div>
+          </div>
+        </div>
+
+        <div data-state="inactive" data-orientation="horizontal" role="tabpanel" aria-labelledby="radix-_r_1h_-trigger-reviews" id="radix-_r_1h_-content-reviews" data-panel="reviews" tabindex="0" class="ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 space-y-4 mt-4" hidden="">
+          <div class="rounded-xl border bg-card text-card-foreground transition-all duration-200 shadow-[var(--shadow-card)]">
+            <div class="p-6 py-12 text-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-inbox text-muted-foreground/50 mx-auto mb-4 h-12 w-12">
+                <polyline points="22 12 16 12 14 15 10 15 8 12 2 12"></polyline>
+                <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path>
+              </svg>
+              <p class="font-medium">No reviews yet</p>
+              <p class="text-muted-foreground mt-1 text-sm">Reviews you perform will appear here.</p>
+            </div>
+          </div>
+        </div>
+
+        <div data-state="inactive" data-orientation="horizontal" role="tabpanel" aria-labelledby="radix-_r_1h_-trigger-audits" id="radix-_r_1h_-content-audits" data-panel="audits" tabindex="0" class="ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 space-y-4 mt-4" hidden="">
+          <div class="rounded-xl border bg-card text-card-foreground transition-all duration-200 shadow-[var(--shadow-card)]">
+            <div class="p-6 py-12 text-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-inbox text-muted-foreground/50 mx-auto mb-4 h-12 w-12">
+                <polyline points="22 12 16 12 14 15 10 15 8 12 2 12"></polyline>
+                <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path>
+              </svg>
+              <p class="font-medium">No quality audits yet</p>
+              <p class="text-muted-foreground mt-1 text-sm">Quality audit results will appear here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>

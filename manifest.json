@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "name": "AtlasCapture-Bypass",
+  "version": "1.1.0",
+  "description": "JWT-authenticated Atlas Capture extension with Full Label Review workflow.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab",
+    "tabs",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://audit.atlascapture.io/*",
+    "https://*.atlascapture.io/*",
+    "http://localhost:5000/*",
+    "http://127.0.0.1:5000/*"
+  ],
+  "icons": {
+    "128": "icons/icon128.png",
+    "48": "icons/icon48.png",
+    "16": "icons/icon16.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "atlas-fragments/*"
+      ],
+      "matches": [
+        "https://*.atlascapture.io/*"
+      ]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Open Extension",
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "48": "icons/icon48.png",
+      "16": "icons/icon16.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.atlascapture.io/*"
+      ],
+      "js": [
+        "content.js",
+        "flr-ui.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
